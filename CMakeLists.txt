@@ -27,6 +27,7 @@ add_executable(cpp_learning
     utils/vector_utils.cpp
     utils/string_utils.hpp
     utils/string_utils.cpp
+    dsa/strings/longest_common_prefix.cpp
 )
 
 target_include_directories(cpp_learning PRIVATE
