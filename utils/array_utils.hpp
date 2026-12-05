@@ -4,7 +4,7 @@ namespace utils {
     // Print arrays
     void print_arrays(int *arr, int n);
 
-    // manually delete a number from array
+    // Manually delete a number from array
     void delete_num_from_array(int arr[], int &n, int index);
 
     // Reverse an array
